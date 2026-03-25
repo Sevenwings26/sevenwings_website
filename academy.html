@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sevenwings Academy · Become a Data & AI Engineer</title>
+  <!-- Tailwind CSS + Font Awesome -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- NAVBAR (consistent with landing page pattern) -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <!-- Logo + brand -->
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-xl gradient-border flex items-center justify-center text-white font-bold text-sm shadow-md">
+            <i class="fas fa-feather-alt text-white text-xs"></i>
+          </div>
+          <span class="font-bold text-xl tracking-tight text-gray-800">Sevenwings</span>
+          <span class="hidden sm:inline-block text-xs font-medium text-gray-400 ml-1">| ecosystem</span>
+        </div>
+        
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="./index.html" class="text-gray-700 hover:text-purple-600 transition">Home</a>
+          <a href="#programs" class="text-gray-700 hover:text-purple-600 transition">Programs</a>
+          <a href="#why-us" class="text-gray-700 hover:text-purple-600 transition">Why Us</a>
+          <a href="#fellowship" class="text-gray-700 hover:text-purple-600 transition">Fellowship</a>
+        <!-- </div>
+        <div class="hidden sm:flex items-center gap-3"> -->
+          <a href="#cta" class="px-5 py-2 text-sm font-semibold rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-sm hover:shadow-md transition-all duration-200">
+            <i class="fas fa-graduation-cap mr-1"></i> Apply Now
+          </a>
+        </div>
+        <div class="md:hidden flex items-center">
+          <button id="mobileMenuBtn" class="text-gray-700 focus:outline-none text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden flex-col pb-5 space-y-3 text-base font-medium border-t border-gray-100/80 mt-1 pt-4">
+        <a href="./index.html" class="block py-2 text-gray-700 hover:text-purple-600">Home</a>
+        <a href="#programs" class="block py-2 text-gray-700 hover:text-purple-600">Programs</a>
+        <a href="#why-us" class="block py-2 text-gray-700 hover:text-purple-600">Why Us</a>
+        <a href="#fellowship" class="block py-2 text-gray-700 hover:text-purple-600">Fellowship</a>
+        <a href="#cta" class="block text-center bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-full py-2 text-sm font-semibold mt-2">Apply Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="overflow-x-hidden">
+    <!-- SECTION 1 — Headline: Become a Data & AI Engineer -->
+    <section class="pt-10 md:pt-15 relative hero-pattern overflow-hidden">
+    <!-- <section class="relative overflow-hidden bg-white"> -->
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-16 md:py-24 lg:py-28">
+        <div class="text-center max-w-4xl mx-auto">
+          <div class="inline-flex items-center gap-2 bg-purple-50 rounded-full px-4 py-1.5 mb-6 text-purple-700 text-sm font-medium border border-purple-100/50">
+            <i class="fas fa-rocket text-xs"></i>
+            <span>Career transformation · Hands-on engineering</span>
+          </div>
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-gray-900">
+            Become a Data & AI Engineer — <span class="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Build Real Systems, Not Just Theory</span>
+          </h1>
+          <p class="mt-6 text-lg md:text-xl text-gray-500 max-w-2xl mx-auto">
+            Join a community of engineers building production-grade AI applications and data platforms. Graduate with a portfolio that speaks for itself.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#cta" class="group inline-flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold px-8 py-3 rounded-xl shadow-md hover:shadow-xl transition-all duration-200 hover:scale-[1.02]">
+              <i class="fas fa-user-graduate"></i>
+              Apply Now — Limited Spots
+              <i class="fas fa-arrow-right text-sm group-hover:translate-x-1 transition"></i>
+            </a>
+            <a href="#programs" class="group inline-flex items-center justify-center gap-2 bg-white border-2 border-gray-200 hover:border-purple-300 text-gray-800 font-semibold px-8 py-3 rounded-xl transition-all duration-200 shadow-sm">
+              <i class="fas fa-chalkboard-user text-purple-500"></i>
+              View Programs
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — Outcome: Build real projects, deploy systems, job-ready portfolio -->
+    <section class="py-16 md:py-20 bg-gray-50/60 border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="text-center mb-12">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-gray-200/70 text-gray-700 text-sm font-semibold">What you'll achieve</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight">Graduate with <span class="text-purple-600">real-world firepower</span></h2>
+          <p class="text-gray-500 max-w-2xl mx-auto mt-4">No toy projects. No theoretical fluff. Just engineering that lands you the job.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 text-center card-hover">
+            <div class="w-16 h-16 rounded-2xl outcome-icon flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl">
+              <i class="fas fa-code-branch"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 text-xl">Build Real Projects</h3>
+            <p class="text-gray-500 mt-2">End-to-end data pipelines, AI-powered apps, and backend systems that solve actual business problems.</p>
+          </div>
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 text-center card-hover">
+            <div class="w-16 h-16 rounded-2xl outcome-icon flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl">
+              <i class="fas fa-cloud-upload-alt"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 text-xl">Deploy Systems</h3>
+            <p class="text-gray-500 mt-2">Learn CI/CD, cloud deployment (AWS/GCP), containerization, and monitoring — just like in industry.</p>
+          </div>
+          <div class="bg-white border border-gray-200 rounded-2xl p-6 text-center card-hover">
+            <div class="w-16 h-16 rounded-2xl outcome-icon flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl">
+              <i class="fas fa-briefcase"></i>
+            </div>
+            <h3 class="font-bold text-gray-800 text-xl">Gain Job-Ready Portfolio</h3>
+            <p class="text-gray-500 mt-2">4+ production-grade projects, GitHub contributions, and a personal brand that attracts recruiters.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — Programs (Two Offers: Data Analytics Track & AI Engineering Track) -->
+    <section id="programs" class="py-20 md:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="text-center mb-12">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-purple-100 text-purple-700 text-sm font-semibold">Choose your path</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight">Career tracks designed for <span class="text-purple-600">industry relevance</span></h2>
+          <p class="text-gray-500 max-w-2xl mx-auto mt-4">Both tracks include live sessions, real projects, and direct mentorship.</p>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- Data Analytics Track -->
+          <div class="program-card bg-white border border-gray-200 rounded-2xl p-8 shadow-sm transition-all">
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center text-indigo-600 text-xl mb-4">
+                  <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800">Data Analytics Track</h3>
+                <p class="text-gray-500 mt-2 text-lg">Turn data into business insights</p>
+                <p class="text-3xl font-extrabold text-indigo-600 mt-4">From ₦450,000</p>
+              </div>
+            </div>
+            <ul class="mt-6 space-y-3 text-sm text-gray-600">
+              <li class="flex gap-2"><i class="fas fa-check-circle text-indigo-500 mt-0.5"></i> SQL, Python, Pandas, NumPy mastery</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-indigo-500 mt-0.5"></i> Data visualization (Tableau, Power BI, Matplotlib)</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-indigo-500 mt-0.5"></i> Statistical analysis & A/B testing</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-indigo-500 mt-0.5"></i> Real-world dashboard & reporting projects</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-indigo-500 mt-0.5"></i> 12 weeks · Live cohorts · Portfolio review</li>
+            </ul>
+            <div class="mt-8 pt-4 border-t border-gray-100">
+              <span class="text-xs text-gray-400">🎯 Ideal for: aspiring analysts, BI specialists, data-driven professionals</span>
+            </div>
+          </div>
+          <!-- AI Engineering Track -->
+          <div class="program-card bg-white border-2 border-purple-100 rounded-2xl p-8 shadow-md relative transition-all">
+            <div class="absolute -top-3 left-6 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full">⭐ HANDS-ON AI</div>
+            <div class="flex justify-between items-start">
+              <div>
+                <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600 text-xl mb-4">
+                  <i class="fas fa-brain"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800">AI Engineering Track</h3>
+                <p class="text-gray-500 mt-2 text-lg">Build and deploy intelligent systems</p>
+                <p class="text-3xl font-extrabold text-purple-600 mt-4">From ₦640,000</p>
+              </div>
+            </div>
+            <ul class="mt-6 space-y-3 text-sm text-gray-600">
+              <li class="flex gap-2"><i class="fas fa-check-circle text-purple-500 mt-0.5"></i> Machine Learning & Deep Learning (scikit-learn, PyTorch)</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-purple-500 mt-0.5"></i> LLMs, RAG pipelines, AI agents & prompt engineering</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-purple-500 mt-0.5"></i> Deploy models as APIs (FastAPI, Docker, cloud)</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-purple-500 mt-0.5"></i> MLOps fundamentals & model monitoring</li>
+              <li class="flex gap-2"><i class="fas fa-check-circle text-purple-500 mt-0.5"></i> 16 weeks · Build 3 full AI systems + capstone</li>
+            </ul>
+            <div class="mt-8 pt-4 border-t border-gray-100">
+              <span class="text-xs text-gray-400">🤖 Ideal for: software engineers, CS grads, AI enthusiasts ready to build</span>
+            </div>
+          </div>
+        </div>
+        <p class="text-center text-gray-400 text-sm mt-8">* Flexible payment plans available. Scholarships for exceptional candidates.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — Why Sevenwings (Differentiation) -->
+    <section id="why-us" class="py-20 md:py-24 bg-gray-50/70 border-y border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="text-center mb-12">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-gray-200/70 text-gray-700 text-sm font-semibold">Why engineers choose us</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight">More than a bootcamp — <span class="text-indigo-600">an engineering ecosystem</span></h2>
+        </div>
+        <div class="grid md:grid-cols-4 gap-6">
+          <div class="text-center p-6">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-100 flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3 class="font-bold text-gray-800">Real-world projects</h3>
+            <p class="text-gray-500 text-sm mt-2">Build actual applications used by real users — not toy datasets.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl">
+              <i class="fas fa-cloud-upload-alt"></i>
+            </div>
+            <h3 class="font-bold text-gray-800">Production-level training</h3>
+            <p class="text-gray-500 text-sm mt-2">CI/CD, Docker, cloud deployment, testing — industry standards.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="w-14 h-14 rounded-2xl bg-indigo-100 flex items-center justify-center mx-auto mb-4 text-indigo-600 text-2xl">
+              <i class="fas fa-chalkboard-user"></i>
+            </div>
+            <h3 class="font-bold text-gray-800">Direct mentorship</h3>
+            <p class="text-gray-500 text-sm mt-2">1-on-1 guidance from senior engineers working in the field.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center mx-auto mb-4 text-purple-600 text-2xl">
+              <i class="fas fa-trophy"></i>
+            </div>
+            <h3 class="font-bold text-gray-800">Path to Fellowship</h3>
+            <p class="text-gray-500 text-sm mt-2">Top graduates join Sevenwings Lab on live client projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — Fellowship Hook (Very Powerful) -->
+    <section id="fellowship" class="py-20 md:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="relative rounded-3xl overflow-hidden border border-indigo-100 shadow-xl">
+          <div class="absolute inset-0 bg-gradient-to-r from-indigo-50/80 to-purple-50/80"></div>
+          <div class="relative p-8 md:p-12 lg:p-16 fellowship-card">
+            <div class="flex flex-col lg:flex-row items-center gap-10">
+              <div class="flex-1 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-indigo-100 rounded-full px-4 py-1.5 mb-4 text-indigo-700 text-sm font-semibold">
+                  <i class="fas fa-crown"></i>
+                  <span>Your career accelerator</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 leading-tight">
+                  The Sevenwings Fellowship
+                </h2>
+                <p class="text-xl text-gray-600 mt-4 font-medium">
+                  Top students get to work on real client projects through <span class="text-indigo-600 font-bold">Sevenwings Lab</span>.
+                </p>
+                <div class="mt-6 space-y-4 text-gray-600">
+                  <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-indigo-500 text-xl mt-0.5"></i>
+                    <span>Work on paid client engagements — build your resume with real commercial experience</span>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-indigo-500 text-xl mt-0.5"></i>
+                    <span>Collaborate directly with senior engineers and get mentored by industry experts</span>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-indigo-500 text-xl mt-0.5"></i>
+                    <span>Earn while you learn — fellows receive stipends and project-based compensation</span>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i class="fas fa-check-circle text-indigo-500 text-xl mt-0.5"></i>
+                    <span>Fast-track to full-time roles at Sevenwings Lab or partner companies</span>
+                  </div>
+                </div>
+                <div class="mt-8">
+                  <div class="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm rounded-full px-4 py-2 text-sm font-medium text-gray-700 border border-gray-200">
+                    <i class="fas fa-users"></i>
+                    <span>Only top 15% of graduates earn fellowship placement</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex-1 flex justify-center">
+                <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-6 shadow-2xl border border-gray-100 max-w-sm">
+                  <div class="flex items-center gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-r from-indigo-500 to-purple-500 flex items-center justify-center text-white">
+                      <i class="fas fa-star"></i>
+                    </div>
+                    <span class="font-bold text-gray-800">Fellowship Impact</span>
+                  </div>
+                  <div class="space-y-3 text-sm">
+                    <div class="flex justify-between"><span class="text-gray-500">Fellows placed in 2024:</span><span class="font-bold text-gray-800">12 engineers</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Client projects delivered:</span><span class="font-bold text-gray-800">8 production systems</span></div>
+                    <div class="flex justify-between"><span class="text-gray-500">Average fellowship stipend:</span><span class="font-bold text-gray-800">₦250,000 - ₦500,000</span></div>
+                  </div>
+                  <div class="mt-5 pt-4 border-t border-gray-100 text-xs text-gray-400 text-center">
+                    *Fellowship selection based on program performance and technical assessment
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — CTA: Join Waitlist / Apply Now -->
+    <section id="cta" class="py-20 md:py-24 bg-gradient-to-br from-gray-900 to-gray-800">
+      <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
+        <div class="relative rounded-3xl bg-white/5 backdrop-blur-sm border border-white/10 p-8 md:p-12 shadow-2xl">
+          <div class="absolute top-0 right-0 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl"></div>
+          <div class="absolute bottom-0 left-0 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"></div>
+          <i class="fas fa-graduation-cap text-4xl text-purple-400 mb-4 relative z-10"></i>
+          <h2 class="text-3xl md:text-4xl font-bold text-white relative z-10">Ready to upgrade your career?</h2>
+          <p class="text-gray-300 text-lg max-w-2xl mx-auto mt-4 relative z-10">
+            Spots are limited. Join the next cohort and start building systems that matter.
+          </p>
+          <div class="mt-10 relative z-10 flex flex-col sm:flex-row gap-5 justify-center">
+            <a href="#" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all hover:scale-[1.02] text-lg">
+              <i class="fas fa-paper-plane"></i> Apply Now — Limited Spots
+              <i class="fas fa-arrow-right text-sm transition"></i>
+            </a>
+            <a href="#" class="inline-flex items-center justify-center gap-2 bg-white/10 border border-white/20 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/20 transition-all text-lg">
+              <i class="fas fa-bell"></i> Join Waitlist
+            </a>
+          </div>
+          <div class="mt-6 flex flex-wrap justify-center gap-4 text-xs text-gray-400 relative z-10">
+            <span><i class="fas fa-check-circle text-purple-400"></i> Next cohort: May 2026</span>
+            <span><i class="fas fa-check-circle text-purple-400"></i> 100% online · Live sessions</span>
+            <span><i class="fas fa-check-circle text-purple-400"></i> Payment plans available</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer matching landing page style -->
+    <footer class="border-t border-gray-100 py-8 bg-gray-50/30">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+        <div class="flex items-center gap-2"><i class="fas fa-feather-alt text-purple-400 text-xs"></i> Sevenwings Academy — Build Real Systems, Not Just Theory</div>
+        <div>© 2025 Sevenwings Academy. Upgrade your career.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function() {
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+      // Smooth anchor offset for fixed navbar
+      const allLinks = document.querySelectorAll('a[href^="#"]');
+      allLinks.forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === "#" || targetId === "") return;
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const offsetTop = targetElement.getBoundingClientRect().top + window.pageYOffset - 80;
+            window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
+

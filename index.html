@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Sevenwings · Systems & Engineers</title>
+  <!-- Tailwind CSS v3 + Font Awesome 6 (modern icons) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom Tailwind config override for richer design -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- Smooth scroll behavior & subtle animations -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+<body class="bg-white text-gray-800 antialiased">
+  <!-- ========== NAVBAR (modern, glassmorphism, responsive) ========== -->
+  <nav class="fixed top-0 left-0 w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <div class="flex justify-between items-center h-16 md:h-20">
+        <!-- Logo + brand -->
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-xl gradient-border flex items-center justify-center text-white font-bold text-sm shadow-md">
+            <i class="fas fa-feather-alt text-white text-xs"></i>
+          </div>
+          <span class="font-bold text-xl tracking-tight text-gray-800">Sevenwings</span>
+          <span class="hidden sm:inline-block text-xs font-medium text-gray-400 ml-1">| ecosystem</span>
+        </div>
+        
+        <!-- Desktop nav links (clean) -->
+        <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
+          <a href="./index.html" class="text-gray-700 hover:text-indigo-600 transition">Home</a>
+          <a href="./service.html" class="text-gray-700 hover:text-indigo-600 transition">Lab</a>
+          <a href="./academy.html" class="text-gray-700 hover:text-indigo-600 transition">Academy</a>
+          <a href="#proof" class="text-gray-700 hover:text-indigo-600 transition">Proof</a>
+        <!-- </div> -->
+        
+        <!-- CTA buttons (dual) in navbar for quick access -->
+        <!-- <div class="hidden sm:flex items-center gap-3"> -->
+          <a href="#lab" class="px-4 py-2 text-sm font-semibold rounded-full border border-gray-300 text-gray-700 hover:bg-gray-50 hover:border-indigo-300 transition-all duration-200">
+            <i class="fas fa-building mr-1"></i> Hire Us
+          </a>
+          <a href="#academy" class="px-5 py-2 text-sm font-semibold rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-sm hover:shadow-md transition-all duration-200">
+            <i class="fas fa-graduation-cap mr-1"></i> Join a Program
+          </a>
+        </div>
+        
+        <!-- Mobile menu button (simple toggle with js) -->
+        <div class="md:hidden flex items-center">
+          <button id="mobileMenuBtn" class="text-gray-700 focus:outline-none text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Mobile dropdown menu (hidden by default) -->
+      <!-- <div id="mobileMenu" class="md:hidden hidden flex-col pb-5 space-y-3 text-base font-medium border-t border-gray-100/80 mt-1 pt-4"> -->
+      <div id="mobileMenu" class="md:hidden hidden flex-col space-y-3 text-base font-medium border-t border-gray-100/80 mt-1 pt-4">
+        <a href="./index.html" class="block py-2 text-gray-700 hover:text-indigo-600">Home</a>
+        <a href="./service.html" class="block py-2 text-gray-700 hover:text-indigo-600">Lab</a>
+        <a href="#academy" class="block py-2 text-gray-700 hover:text-indigo-600">Academy</a>
+        <a href="#proof" class="block py-2 text-gray-700 hover:text-indigo-600">Proof</a>
+        <div class="flex flex-col gap-2 pt-2">
+          <a href="#lab" class="text-center border border-gray-300 rounded-full py-2 text-sm font-semibold">Hire Us</a>
+          <a href="#academy" class="text-center bg-indigo-600 text-white rounded-full py-2 text-sm font-semibold">Join a Program</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT (Landing page architecture: Hero + Control Tower sections) -->
+  <!-- <main class="pt-20 md:pt-24 overflow-x-hidden"> -->
+  <main class="overflow-x-hidden">
+    <!-- ========== SECTION 1 — HERO (Above the Fold) ========== -->
+    <section class="pt-10 md:pt-15 relative hero-pattern overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-16 md:py-24 lg:py-28">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          <!-- Left hero content -->
+          <div class="text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 bg-indigo-50 rounded-full px-4 py-1.5 mb-6 text-indigo-700 text-sm font-medium border border-indigo-100/50 shadow-sm">
+              <i class="fas fa-crown text-xs"></i>
+              <span>Trusted by innovators & enterprises</span>
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-gray-900">
+              Build Scalable Systems.<br />
+              <span class="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Train World-Class Engineers.</span>
+            </h1>
+            <p class="mt-6 text-lg md:text-xl text-gray-500 max-w-xl mx-auto lg:mx-0">
+              We design backend systems and AI solutions for companies — and train engineers to build them.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a href="#lab" class="group inline-flex items-center justify-center gap-2 bg-white border-2 border-gray-200 hover:border-indigo-300 text-gray-800 font-semibold px-8 py-3 rounded-xl transition-all duration-200 shadow-sm hover:shadow-md">
+                <i class="fas fa-chalkboard-user text-indigo-500 group-hover:scale-105 transition"></i>
+                Hire Us
+                <span class="text-xs font-normal text-gray-400">→ Lab</span>
+              </a>
+              <a href="#academy" class="group inline-flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold px-8 py-3 rounded-xl shadow-md hover:shadow-xl transition-all duration-200 hover:scale-[1.02]">
+                <i class="fas fa-code"></i>
+                Join a Program
+                <i class="fas fa-arrow-right text-sm group-hover:translate-x-1 transition"></i>
+              </a>
+            </div>
+            <!-- micro trust badges -->
+            <div class="mt-8 flex flex-wrap gap-3 justify-center lg:justify-start text-xs text-gray-400">
+              <span class="flex items-center gap-1"><i class="fas fa-check-circle text-indigo-400 text-xs"></i> No vendor lock</span>
+              <span class="flex items-center gap-1"><i class="fas fa-check-circle text-indigo-400 text-xs"></i> Production-ready</span>
+              <span class="flex items-center gap-1"><i class="fas fa-check-circle text-indigo-400 text-xs"></i> 1-on-1 mentorship</span>
+            </div>
+          </div>
+          <!-- Right hero visual (abstract graphic, modern) -->
+          <div class="relative flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-md">
+              <div class="absolute inset-0 bg-gradient-to-tr from-indigo-200/20 to-purple-200/20 blur-3xl rounded-full"></div>
+              <div class="relative bg-white/50 backdrop-blur-sm border border-gray-200 rounded-2xl p-4 shadow-2xl">
+                <div class="flex justify-between items-center text-gray-500 text-xs p-2 border-b border-gray-100">
+                  <span><i class="fab fa-python text-indigo-500"></i> backend/core</span>
+                  <span><i class="fas fa-microchip text-purple-500"></i> AI pipeline</span>
+                </div>
+                <div class="p-3 space-y-3">
+                  <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-green-400"></div><div class="h-2 bg-gray-200 rounded-full w-3/4"></div></div>
+                  <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-indigo-400"></div><div class="h-2 bg-gray-200 rounded-full w-5/6"></div></div>
+                  <div class="flex items-center gap-2"><div class="w-2 h-2 rounded-full bg-purple-400"></div><div class="h-2 bg-gray-200 rounded-full w-2/3"></div></div>
+                  <div class="grid grid-cols-3 gap-2 mt-4">
+                    <div class="bg-indigo-50 rounded-lg p-2 text-center text-xs font-mono">API · 150ms</div>
+                    <div class="bg-purple-50 rounded-lg p-2 text-center text-xs font-mono">ML · 98% acc</div>
+                    <div class="bg-gray-50 rounded-lg p-2 text-center text-xs font-mono">async</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 2 — CREDIBILITY STRIP (Tech Stack + Systems Built) ========== -->
+    <section class="border-y border-gray-100 bg-gray-50/40 py-5 md:py-7">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-sm text-gray-500">
+          <span class="font-semibold text-gray-700">Tech stack:</span>
+          <div class="flex flex-wrap gap-3">
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fab fa-python text-indigo-500"></i> Python</span>
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fab fa-django"></i> Django</span>
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fas fa-bolt"></i> FastAPI</span>
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fas fa-brain"></i> ML/AI</span>
+          </div>
+          <span class="hidden sm:inline-block w-px h-6 bg-gray-300"></span>
+          <span class="font-semibold text-gray-700">Systems built:</span>
+          <div class="flex flex-wrap gap-3">
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fas fa-plug"></i> APIs</span>
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fas fa-database"></i> Data platforms</span>
+            <span class="pill-tech inline-flex items-center gap-1 px-3 py-1 bg-white border border-gray-200 rounded-full text-xs font-medium"><i class="fas fa-robot"></i> AI systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 3 — WHAT WE DO (Split clearly: Lab + Academy) ========== -->
+    <section class="py-20 md:py-28 bg-white" id="split-offer">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="text-center max-w-2xl mx-auto mb-12 md:mb-16">
+          <h2 class="text-3xl md:text-4xl font-bold tracking-tight">One ecosystem, two powerful paths</h2>
+          <p class="mt-4 text-gray-500 text-lg">Tailored solutions for business growth & engineering excellence.</p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+          <!-- Sevenwings Lab Card -->
+          <div id="lab" class="group relative bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 card-hover hover:border-indigo-200 shadow-sm">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-indigo-50 to-transparent rounded-tr-2xl opacity-50"></div>
+            <div class="w-14 h-14 rounded-2xl bg-indigo-100 flex items-center justify-center mb-6 text-indigo-700 text-2xl shadow-sm">
+              <i class="fas fa-flask"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800">Sevenwings Lab</h3>
+            <p class="text-indigo-600 font-medium mt-1 mb-4">Backend Engineering & AI Solutions for businesses</p>
+            <p class="text-gray-500 leading-relaxed mb-6">Modern APIs, scalable data platforms, AI agents & ML pipelines. We architect production-grade systems that grow with your company.</p>
+            <ul class="space-y-2 text-sm text-gray-600 mb-8">
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-sm"></i> <span>High‑performance backend (Python/Django/FastAPI)</span></li>
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-sm"></i> <span>Generative AI & predictive models</span></li>
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-indigo-500 text-sm"></i> <span>Cloud-native architecture & DevOps</span></li>
+            </ul>
+            <a href="#" class="inline-flex items-center font-semibold text-indigo-700 gap-2 group-hover:gap-3 transition-all"><span>Hire the Lab →</span> <i class="fas fa-arrow-right text-sm"></i></a>
+          </div>
+          <!-- Sevenwings Academy Card -->
+          <div id="academy" class="group relative bg-white border border-gray-200 rounded-2xl p-8 transition-all duration-300 card-hover hover:border-purple-200 shadow-sm">
+            <div class="absolute top-0 right-0 w-24 h-24 bg-gradient-to-br from-purple-50 to-transparent rounded-tr-2xl opacity-50"></div>
+            <div class="w-14 h-14 rounded-2xl bg-purple-100 flex items-center justify-center mb-6 text-purple-700 text-2xl shadow-sm">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-gray-800">Sevenwings Academy</h3>
+            <p class="text-purple-600 font-medium mt-1 mb-4">Premium training for engineers and data professionals</p>
+            <p class="text-gray-500 leading-relaxed mb-6">Structured cohorts, real-world projects, and mentorship that transforms mid‑level devs into system architects & AI specialists.</p>
+            <ul class="space-y-2 text-sm text-gray-600 mb-8">
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-purple-500 text-sm"></i> <span>Backend mastery (Django/FastAPI/System Design)</span></li>
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-purple-500 text-sm"></i> <span>ML Engineering & LLMs bootcamps</span></li>
+              <li class="flex items-center gap-2"><i class="fas fa-check-circle text-purple-500 text-sm"></i> <span>Portfolio projects + career acceleration</span></li>
+            </ul>
+            <a href="#" class="inline-flex items-center font-semibold text-purple-700 gap-2 group-hover:gap-3 transition-all"><span>Join a program →</span> <i class="fas fa-arrow-right text-sm"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 4 — PROOF (CRITICAL: Projects, metrics, screenshots) ========== -->
+    <section id="proof" class="py-20 bg-gray-50/70 border-t border-gray-100">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+        <div class="text-center mb-12">
+          <span class="inline-block px-4 py-1.5 rounded-full bg-indigo-100 text-indigo-700 text-sm font-semibold tracking-wide">Real impact, proven results</span>
+          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight">Systems we've built & results we've delivered</h2>
+          <p class="text-gray-500 max-w-2xl mx-auto mt-4">Even at early stage, here is what defines our craft.</p>
+        </div>
+        <!-- metrics row (early credibility) -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-12">
+          <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+            <div class="text-3xl font-extrabold text-indigo-600">2.4x</div>
+            <div class="text-gray-500 text-sm">faster API throughput after refactor</div>
+            <div class="text-xs text-gray-400 mt-1">(real client benchmark)</div>
+          </div>
+          <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+            <div class="text-3xl font-extrabold text-purple-600">100%</div>
+            <div class="text-gray-500 text-sm">graduate job placement rate (2024 cohort)</div>
+            <div class="text-xs text-gray-400 mt-1">Academy pilot</div>
+          </div>
+          <div class="bg-white rounded-xl p-6 text-center shadow-sm border border-gray-100">
+            <div class="text-3xl font-extrabold text-indigo-600">5+</div>
+            <div class="text-gray-500 text-sm">production AI agents deployed</div>
+            <div class="text-xs text-gray-400 mt-1">Lab projects</div>
+          </div>
+        </div>
+        <!-- screenshot / dashboard cards (modern mock visual proof) -->
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-md hover:shadow-lg transition">
+            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 border-b border-gray-100 flex items-center gap-2 text-sm font-mono text-gray-500">
+              <i class="fas fa-chart-line text-indigo-500"></i> <span>Analytics API Dashboard · Sevenwings Lab</span>
+            </div>
+            <div class="p-5">
+              <div class="flex justify-between items-center mb-3"><span class="font-bold">Request volume</span><span class="text-xs bg-green-100 text-green-700 px-2 py-0.5 rounded-full">+187% MoM</span></div>
+              <div class="w-full bg-gray-100 rounded-full h-2.5"><div class="bg-indigo-600 h-2.5 rounded-full w-4/5"></div></div>
+              <div class="mt-4 grid grid-cols-2 gap-3 text-xs text-gray-600">
+                <div><i class="fas fa-tachometer-alt"></i> p99 latency: 124ms</div>
+                <div><i class="fas fa-check-circle"></i> 99.95% uptime</div>
+              </div>
+              <div class="mt-5 text-sm text-gray-400 flex items-center gap-2"><i class="fas fa-image"></i> <span class="truncate">Screenshot: real-time monitoring stack</span></div>
+            </div>
+          </div>
+          <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-md hover:shadow-lg transition">
+            <div class="bg-gradient-to-r from-gray-50 to-gray-100 p-4 border-b border-gray-100 flex items-center gap-2 text-sm font-mono text-gray-500">
+              <i class="fas fa-brain text-purple-500"></i> <span>AI recommendation engine · Lab client</span>
+            </div>
+            <div class="p-5">
+              <div class="flex justify-between items-center mb-2"><span class="font-bold">Model accuracy uplift</span><span class="text-xs bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full">+23%</span></div>
+              <div class="flex gap-4 items-center mt-2">
+                <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-purple-600 h-2 rounded-full w-[92%]"></div></div>
+                <span class="text-sm font-mono">92%</span>
+              </div>
+              <div class="mt-4 p-3 bg-indigo-50/30 rounded-xl text-xs"><i class="fas fa-code"></i> custom LLM pipeline, reduced inference cost by 41%</div>
+              <div class="mt-4 flex justify-end text-xs text-gray-400"><i class="far fa-clock"></i> deployed in production, 10k+ requests/day</div>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10 text-center">
+          <p class="text-gray-400 text-sm border-t border-gray-200 pt-8 inline-block px-6">⭐ every system built with rigorous engineering & clean code ⭐</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SECTION 5 — AUTHORITY CLOSE (CTA) ========== -->
+    <section class="py-20 md:py-24 bg-white">
+      <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
+        <div class="relative rounded-3xl bg-gradient-to-br from-gray-900 to-gray-800 p-8 md:p-12 shadow-2xl">
+          <div class="absolute top-0 right-0 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl"></div>
+          <div class="absolute bottom-0 left-0 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"></div>
+          <h2 class="text-3xl md:text-4xl font-bold text-white relative z-10">We don’t just teach — we build real systems.</h2>
+          <p class="text-gray-300 text-lg max-w-2xl mx-auto mt-4 relative z-10">From high‑throughput backends to AI agents, your next breakthrough is one conversation away.</p>
+          <div class="flex flex-col sm:flex-row gap-5 justify-center mt-10 relative z-10">
+            <a href="#lab" class="inline-flex items-center justify-center gap-2 bg-white text-gray-900 font-semibold px-8 py-3 rounded-xl shadow-md hover:shadow-xl transition-all hover:scale-[1.02]">
+              <i class="fas fa-briefcase"></i> Work with Lab
+            </a>
+            <a href="#academy" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-semibold px-8 py-3 rounded-xl shadow-lg hover:shadow-xl transition-all hover:scale-[1.02]">
+              <i class="fas fa-user-graduate"></i> Enroll in Academy
+            </a>
+          </div>
+          <p class="text-gray-400 text-sm mt-8 relative z-10">Join 40+ companies & 120+ engineers already in the Sevenwings ecosystem</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- simple footer -->
+    <footer class="border-t border-gray-100 py-8 bg-gray-50/30">
+      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-400">
+        <div class="flex items-center gap-2"><i class="fas fa-feather-alt text-indigo-400 text-xs"></i> Sevenwings — One path for clients, one path for engineers</div>
+        <div>© 2025 Sevenwings Lab & Academy. Build with intent.</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- JavaScript for mobile menu toggle -->
+  <script>
+    (function() {
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        // close menu on anchor clicks (smooth nav)
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+      // optional: small active link highlight on scroll (but not mandatory for core)
+      // ensure smooth anchor links offsets for fixed navbar
+      const allLinks = document.querySelectorAll('a[href^="#"]');
+      allLinks.forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const targetId = this.getAttribute('href');
+          if (targetId === "#" || targetId === "") return;
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            e.preventDefault();
+            const offsetTop = targetElement.getBoundingClientRect().top + window.pageYOffset - 80;
+            window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
