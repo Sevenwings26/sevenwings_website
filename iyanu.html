@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Iyanu Arowosola · Full-Stack Developer & Systems Architect</title>
+  <title>Iyanu Arowosola · AI, ML & Backend Engineer</title>
   <!-- Tailwind CSS + Font Awesome -->
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=JetBrains+Mono:wght@400;500;600&display=swap');
     * {
       font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
     }
     html {
       scroll-behavior: smooth;
@@ -19,12 +22,6 @@
       background: rgba(10, 10, 10, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid rgba(255,255,255,0.08);
-    }
-    .hover-scale {
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .hover-scale:hover {
-      transform: translateY(-4px);
     }
     .skill-tag {
       transition: all 0.2s ease;
@@ -49,44 +46,36 @@
       border-color: #2d2d2d;
       background: #111111;
     }
-    .gradient-text {
-      background: linear-gradient(135deg, #e5e5e5, #9ca3af);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
     .code-bg {
-      background: radial-gradient(circle at 20% 30%, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0) 70%);
+      background: radial-gradient(circle at 20% 30%, rgba(99, 102, 241, 0.08) 0%, rgba(0,0,0,0) 65%);
     }
   </style>
 </head>
 <body class="bg-black text-gray-200 antialiased">
-  <!-- NAVBAR - Dark/Black theme -->
+  <!-- NAVBAR -->
   <nav class="fixed top-0 left-0 w-full z-50 glass-nav-dark transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
       <div class="flex justify-between items-center h-16 md:h-20">
         <div class="flex items-center gap-2">
-          <div class="w-8 h-8 rounded-xl bg-gray-700 flex items-center justify-center text-white font-bold text-sm shadow-md">
-            <i class="fas fa-code text-xs"></i>
+          <div class="w-8 h-8 rounded-xl bg-gray-800 border border-gray-700 flex items-center justify-center text-indigo-400 font-bold text-sm shadow-md">
+            <i class="fas fa-microchip text-xs"></i>
           </div>
           <span class="font-bold text-xl tracking-tight text-white">Iyanu Arowosola</span>
-          <span class="hidden sm:inline-block text-xs font-medium text-gray-400 ml-1">| Full-Stack Engr</span>
+          <span class="hidden sm:inline-block text-xs font-medium text-gray-400 ml-1">| AI &amp; Backend Engr</span>
         </div>
         <div class="hidden md:flex items-center space-x-8 text-sm font-medium">
           <a href="#experience" class="text-gray-300 hover:text-white transition">Experience</a>
           <a href="#projects" class="text-gray-300 hover:text-white transition">Projects</a>
           <a href="#skills" class="text-gray-300 hover:text-white transition">Skills</a>
           <a href="#contact" class="text-gray-300 hover:text-white transition">Contact</a>
-        <!-- </div>
-        <div class="hidden sm:flex items-center gap-3"> -->
-          <a href="https://github.com/Sevenwings26" target="_blank" class="text-gray-400 hover:text-white transition text-lg"><i class="fab fa-github"></i></a>
-          <a href="https://linkedin.com/in/iyanuarowosola" target="_blank" class="text-gray-400 hover:text-white transition text-lg"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/Sevenwings26" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-400 hover:text-white transition text-lg"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com/in/iyanuarowosola" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-400 hover:text-white transition text-lg"><i class="fab fa-linkedin-in"></i></a>
           <a href="#contact" class="px-5 py-2 text-sm font-semibold rounded-full bg-white text-black hover:bg-gray-200 transition-all duration-200 shadow-md">
             <i class="fas fa-paper-plane mr-1"></i> Hire Me
           </a>
         </div>
         <div class="md:hidden flex items-center">
-          <button id="mobileMenuBtn" class="text-gray-300 focus:outline-none text-2xl">
+          <button id="mobileMenuBtn" aria-label="Toggle Menu" class="text-gray-300 focus:outline-none text-2xl">
             <i class="fas fa-bars"></i>
           </button>
         </div>
@@ -97,8 +86,8 @@
         <a href="#skills" class="block py-2 text-gray-300 hover:text-white">Skills</a>
         <a href="#contact" class="block py-2 text-gray-300 hover:text-white">Contact</a>
         <div class="flex gap-4 pt-2">
-          <a href="https://github.com/Sevenwings26" class="text-gray-400 hover:text-white"><i class="fab fa-github text-xl"></i></a>
-          <a href="https://linkedin.com/in/iyanuarowosola" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in text-xl"></i></a>
+          <a href="https://github.com/Sevenwings26" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-400 hover:text-white"><i class="fab fa-github text-xl"></i></a>
+          <a href="https://linkedin.com/in/iyanuarowosola" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in text-xl"></i></a>
         </div>
       </div>
     </div>
@@ -106,21 +95,21 @@
 
   <main class="pt-20 md:pt-24 overflow-x-hidden">
     
-    <!-- HERO SECTION - Black/Gray Theme -->
+    <!-- HERO SECTION -->
     <section class="relative overflow-hidden code-bg">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-16 md:py-24 lg:py-28">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
-          <div class="lg:col-span-2">
-            <div class="inline-flex items-center gap-2 bg-gray-800/50 rounded-full px-4 py-1.5 mb-6 text-gray-300 text-sm font-medium border border-gray-700">
-              <i class="fas fa-terminal text-xs"></i>
-              <span>Full-Stack/ML Engineer & Systems Architect</span>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 bg-gray-900/80 rounded-full px-4 py-1.5 mb-6 text-indigo-300 text-xs sm:text-sm font-medium border border-gray-800">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>AI, ML &amp; Backend Engineer · Enterprise RAG · LLM Systems</span>
             </div>
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
               <span class="text-white">Iyanu Arowosola</span>
-              <span class="block text-2xl md:text-3xl text-gray-400 mt-3 font-medium">Building scalable systems & cross-platform experiences</span>
+              <span class="block text-2xl md:text-3xl text-gray-400 mt-3 font-medium">Architecting production RAG platforms, fine-tuned LLMs &amp; secure Python backends</span>
             </h1>
-            <p class="mt-6 text-gray-400 text-lg max-w-xl">
-              4+ years designing and building API-driven systems with Django, FastAPI, and Flutter. Multi-tenant architecture, fintech integrations, and production-ready deployments.
+            <p class="mt-6 text-gray-400 text-lg max-w-2xl leading-relaxed">
+              Backend and AI engineer with 4+ years of backend experience, including 2+ years in AI/ML. Specializing in ACL-governed enterprise RAG, stateful LangGraph orchestration, open-weight LLM fine-tuning, and high-throughput FastAPI &amp; Django systems.
             </p>
             <div class="mt-8 flex flex-wrap gap-4">
               <a href="#contact" class="group inline-flex items-center justify-center gap-2 bg-white text-black font-semibold px-8 py-3 rounded-xl hover:bg-gray-200 transition-all duration-200 shadow-lg">
@@ -128,20 +117,50 @@
                 Contact Me
                 <i class="fas fa-arrow-right text-sm group-hover:translate-x-1 transition"></i>
               </a>
-              <a href="#projects" class="group inline-flex items-center justify-center gap-2 bg-gray-800 border border-gray-700 text-white font-semibold px-8 py-3 rounded-xl hover:bg-gray-700 transition-all duration-200">
-                <i class="fas fa-code-branch"></i>
-                View Projects
+              <a href="#projects" class="group inline-flex items-center justify-center gap-2 bg-gray-900 border border-gray-700 text-white font-semibold px-8 py-3 rounded-xl hover:bg-gray-800 transition-all duration-200">
+                <i class="fas fa-layer-group"></i>
+                View Systems
               </a>
             </div>
-            <div class="mt-6 flex flex-wrap gap-4 text-sm text-gray-500">
-              <span><i class="fas fa-phone-alt mr-1 text-gray-500"></i> +234-9067442825</span>
-              <span><i class="fas fa-envelope mr-1 text-gray-500"></i> iarowosola@yahoo.com</span>
+            <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm text-gray-500">
+              <span><i class="fas fa-map-marker-alt mr-1.5 text-gray-500"></i>Ibadan, Nigeria (WAT, UTC+1)</span>
+              <span><i class="fas fa-envelope mr-1.5 text-gray-500"></i>iarowosola25@gmail.com</span>
+              <span><i class="fas fa-phone-alt mr-1.5 text-gray-500"></i>+234-9067442825</span>
             </div>
           </div>
-          <div class="hidden lg:flex justify-center">
-            <div class="relative">
-              <div class="w-64 h-64 rounded-full bg-gradient-to-br from-gray-700 to-gray-900 flex items-center justify-center shadow-2xl border border-gray-700">
-                <i class="fas fa-user-astronaut text-7xl text-gray-400"></i>
+
+          <!-- Architecture Blueprint Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-gray-950 border border-gray-800 rounded-2xl p-6 shadow-2xl">
+              <div class="flex items-center justify-between border-b border-gray-800 pb-3 mb-4">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/80"></span>
+                </div>
+                <span class="font-mono text-xs text-gray-500">rag_orchestrator.py</span>
+              </div>
+              <div class="space-y-3 font-mono text-xs">
+                <div class="flex items-center justify-between bg-gray-900/80 border border-gray-800 rounded-lg px-3 py-2.5">
+                  <span class="text-indigo-400">01. Identity &amp; ACL</span>
+                  <span class="text-gray-300">Keycloak JWT → Qdrant Pre-Filter</span>
+                </div>
+                <div class="flex items-center justify-between bg-gray-900/80 border border-gray-800 rounded-lg px-3 py-2.5">
+                  <span class="text-emerald-400">02. State &amp; Routing</span>
+                  <span class="text-gray-300">LangGraph + Redis Blackboard</span>
+                </div>
+                <div class="flex items-center justify-between bg-gray-900/80 border border-gray-800 rounded-lg px-3 py-2.5">
+                  <span class="text-sky-400">03. Retrieval &amp; SQL</span>
+                  <span class="text-gray-300">BGE Rerank · AST-Validated SQL</span>
+                </div>
+                <div class="flex items-center justify-between bg-gray-900/80 border border-gray-800 rounded-lg px-3 py-2.5">
+                  <span class="text-amber-400">04. Model Serving</span>
+                  <span class="text-gray-300">Gemma 4 (FP8 vLLM / GGUF) · Gemini</span>
+                </div>
+              </div>
+              <div class="mt-4 pt-3 border-t border-gray-800 flex items-center justify-between text-xs text-gray-500">
+                <span>100–1,000+ Enterprise Users</span>
+                <span class="text-emerald-400 font-medium">Read-Only Sandboxed</span>
               </div>
             </div>
           </div>
@@ -149,16 +168,37 @@
       </div>
     </section>
 
-    <!-- SUMMARY SECTION -->
-    <section class="py-12 border-y border-gray-800 bg-black/50">
+    <!-- CORE PILLARS SECTION -->
+    <section class="py-14 border-y border-gray-800 bg-gray-950/60">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="max-w-4xl mx-auto text-center">
-          <p class="text-gray-300 text-lg leading-relaxed">
-            Full-Stack Developer with 4+ years of experience designing and building scalable, API-driven systems using Django and FastAPI. 
-            Strong background in multi-tenant architecture, fintech integrations (Paystack/Flutterwave), and secure authentication systems (OAuth2, JWT, RBAC). 
-            Experienced in bridging backend systems with mobile and web clients, with a growing focus on Flutter-based mobile applications powered by robust backend infrastructure. 
-            Proven ability to optimize performance, reduce latency, and deliver production-ready systems.
-          </p>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-gray-900/40 border border-gray-800 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-4">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h2 class="text-lg font-bold text-white mb-2">Enterprise RAG &amp; Agents</h2>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Modular query routing, LangGraph state machines over Redis JSON blackboards, Keycloak JWT-to-Qdrant ACL pre-filtering, and AST-validated read-only text-to-SQL.
+            </p>
+          </div>
+          <div class="bg-gray-900/40 border border-gray-800 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-emerald-400 mb-4">
+              <i class="fas fa-brain"></i>
+            </div>
+            <h2 class="text-lg font-bold text-white mb-2">LLM Fine-Tuning &amp; Applied ML</h2>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Corpus auditing for data leakage, QLoRA fine-tuning (Gemma 4 MoE &amp; Dense), FP8/GGUF quantization, contrastive embedding/reranker tuning, and ONNX vision pipelines.
+            </p>
+          </div>
+          <div class="bg-gray-900/40 border border-gray-800 rounded-2xl p-6">
+            <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-sky-400 mb-4">
+              <i class="fas fa-server"></i>
+            </div>
+            <h2 class="text-lg font-bold text-white mb-2">Secure Python &amp; Cloud Backends</h2>
+            <p class="text-gray-400 text-sm leading-relaxed">
+              Multi-tenant FastAPI &amp; Django architectures with row-level isolation, Celery/Redis async pipelines, Server-Sent Events, and AWS ECS/RDS/S3 deployments.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -172,100 +212,153 @@
           <div class="w-16 h-0.5 bg-gray-700 mx-auto mt-4"></div>
         </div>
         <div class="space-y-8">
-          <!-- Experience 1 -->
+          <!-- Experience 1: TechyZ Limited -->
           <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-              <h3 class="text-xl font-bold text-white">Full-Stack Developer (Mobile & Backend)</h3>
-              <span class="text-gray-400 text-sm mt-2 md:mt-0">Oct 2025 – Present</span>
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+              <h3 class="text-xl font-bold text-white">Backend / RAG Engineer</h3>
+              <span class="text-emerald-400 text-sm font-medium mt-2 md:mt-0">Jun 2026 – Present</span>
             </div>
-            <p class="text-indigo-400 font-medium mb-3">Medvuno – Multi-Tenant LIMS | Remote</p>
-            <ul class="space-y-2 text-gray-300 text-sm">
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Architected a secure multi-tenant system using a FastAPI/Django hybrid approach, ensuring strict data isolation and PHI/PII compliance.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Developed cross-platform mobile interfaces to consume complex JSON diagnostic data, enabling real-time clinical reporting via asynchronous API calls.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Integrated Gemini AI for automated result interpretation, optimizing mobile delivery of AI-generated insights.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Improved system performance by 40% through Redis caching and Celery task orchestration.</li>
+            <p class="text-indigo-400 font-medium mb-4">TechyZ Limited | Remote</p>
+            <ul class="space-y-2.5 text-gray-300 text-sm">
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Building an on-premise enterprise RAG platform designed for 100–1,000+ users across departments, querying databases, documents, Google Workspace, SharePoint, and Confluence.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Architected a modular RAG orchestrator routing queries to stateless text-to-SQL, ACL-governed Qdrant retrieval, and session-document search strategies.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Integrated Keycloak SSO (OIDC/OAuth2), binding JWT role claims to Qdrant payloads at ingestion and pre-filtering at query time to block unauthorized documents before synthesis.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Built LangGraph state machines over a Redis JSON blackboard for conversational memory, multi-hop transitions, anaphora resolution, and foreign-key propagation.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Secured text-to-SQL with runtime SQLAlchemy schema reflection, AST-level SQL validation, and read-only sandboxes; automated async multi-source ingestion with synchronized Qdrant deletions.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-indigo-400/80 mt-1 text-xs"></i> Audited a multi-jurisdiction AI-governance corpus (EU AI Act, GDPR, NIST AI RMF, Nigeria's NDPA/GAID/NAIS), resolving train/eval leakage ahead of QLoRA fine-tuning on Gemma 4 (26B-A4B MoE, 31B dense) into FP8 (vLLM) and GGUF (Ollama) artifacts, alongside contrastive tuning of Qwen3-Embedding and BGE reranker.</li>
             </ul>
           </div>
-          <!-- Experience 2 -->
+
+          <!-- Experience 2: Medvuno -->
           <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-              <h3 class="text-xl font-bold text-white">Backend & Integration Lead</h3>
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+              <h3 class="text-xl font-bold text-white">Lead Backend Developer (Contract)</h3>
+              <span class="text-gray-400 text-sm mt-2 md:mt-0">Oct 2025 – Mar 2026</span>
+            </div>
+            <p class="text-indigo-400 font-medium mb-4">Medvuno – Multi-Tenant LIMS | Remote</p>
+            <ul class="space-y-2.5 text-gray-300 text-sm">
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Led backend development on a 2-person engineering team building a multi-tenant laboratory information management system (LIMS) on Django with row-level tenant isolation and department-level RBAC.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Built a Gemini-powered diagnostic reporting engine, offloading report generation to a Celery/Redis async pipeline.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Designed an event-driven notification system for critical clinical alerts, decoupling dispatch from core API endpoints.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Owned backend architecture decisions, pull request reviews, schema migration safety, and GitHub Actions CI/CD with AWS ECS deployment and rollback procedures.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 3: MarketPrime -->
+          <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+              <h3 class="text-xl font-bold text-white">Backend &amp; Integration Lead (Part-time)</h3>
               <span class="text-gray-400 text-sm mt-2 md:mt-0">Sep 2024 – Dec 2024</span>
             </div>
-            <p class="text-indigo-400 font-medium mb-3">MarketPrime – E-commerce Platform | Remote</p>
-            <ul class="space-y-2 text-gray-300 text-sm">
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Owned end-to-end integration of Paystack for vendor disbursements and customer payments, handling webhooks and transaction security.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Engineered highly scalable RESTful APIs using Django REST Framework, optimizing response times by 25% for high-volume mobile traffic.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Implemented KYC verification and role-based authentication to secure vendor operations.</li>
+            <p class="text-indigo-400 font-medium mb-4">MarketPrime – E-commerce Marketplace | Remote</p>
+            <ul class="space-y-2.5 text-gray-300 text-sm">
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Led backend and integrations on a ~15-person team building an e-commerce marketplace on Django REST Framework.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Integrated Paystack for customer payments, automated vendor disbursements, and webhook-based reconciliation.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Implemented RBAC and automated vendor KYC verification, and refactored high-traffic APIs for lower latency.</li>
             </ul>
           </div>
-          <!-- Experience 3 -->
+
+          <!-- Experience 4: SQI -->
           <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-              <h3 class="text-xl font-bold text-white">Mobile & Web Developer (API-Driven Systems)</h3>
-              <span class="text-gray-400 text-sm mt-2 md:mt-0">April 2022 – Sep 2024</span>
-            </div>
-            <p class="text-indigo-400 font-medium mb-3">Arcade Dynasty – Fashion Modeling Platform | Remote</p>
-            <ul class="space-y-2 text-gray-300 text-sm">
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Flutter Development: Built and maintained mobile client features with Django backend integration.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Implemented robust client-side logic for JWT-based authentication and persistent user sessions.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Streamlined cloud deployment using Render and Vercel, accelerating release cycles.</li>
-            </ul>
-          </div>
-          <!-- Experience 4 -->
-          <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
-            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
               <h3 class="text-xl font-bold text-white">Python Development Instructor</h3>
-              <span class="text-gray-400 text-sm mt-2 md:mt-0">July 2023 – Nov 2025</span>
+              <span class="text-gray-400 text-sm mt-2 md:mt-0">May 2024 – Jun 2026</span>
             </div>
-            <p class="text-indigo-400 font-medium mb-3">Soft Quest Incorporated (SQI) | Ibadan, Nigeria</p>
-            <ul class="space-y-2 text-gray-300 text-sm">
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Mentored 70+ students in building production-ready systems using Django, OAuth2, and AWS.</li>
-              <li class="flex gap-2"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Delivered training on system design, authentication systems, and API consumption.</li>
+            <p class="text-indigo-400 font-medium mb-4">Soft Quest Incorporated (SQI) | Ibadan, Nigeria</p>
+            <ul class="space-y-2.5 text-gray-300 text-sm">
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Trained 100+ students in backend engineering: OAuth2/JWT/RBAC API security, database design, and AWS deployment.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Guided students in building AI/ML-related Python applications and integrations.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Designed curriculum on system design, database sharding, CI/CD pipelines, and Linux server administration.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 5: Arcade Dynasty -->
+          <div class="experience-card bg-gray-900/50 border border-gray-800 rounded-2xl p-6 md:p-8 transition-all">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between mb-2">
+              <h3 class="text-xl font-bold text-white">Full-Stack Web Developer (Contract)</h3>
+              <span class="text-gray-400 text-sm mt-2 md:mt-0">Apr 2022 – Sep 2024</span>
+            </div>
+            <p class="text-indigo-400 font-medium mb-4">Arcade Dynasty | Remote</p>
+            <ul class="space-y-2.5 text-gray-300 text-sm">
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Built RESTful Django APIs for a React web platform, optimizing PostgreSQL queries for data retrieval.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Implemented JWT authentication and role-based authorization to secure APIs and user sessions.</li>
+              <li class="flex gap-2.5"><i class="fas fa-check-circle text-gray-500 mt-1 text-xs"></i> Worked with frontend developers to ship releases, deploying the backend on Render and frontend on Vercel.</li>
             </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- KEY PROJECTS -->
+    <!-- KEY PROJECTS (3-CARD LAYOUT) -->
     <section id="projects" class="py-20 md:py-24 bg-gray-900/30 border-y border-gray-800">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="text-center mb-12">
           <span class="inline-block px-4 py-1.5 rounded-full bg-gray-800 text-gray-300 text-sm font-semibold">Portfolio</span>
-          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight text-white">Key Projects</h2>
+          <h2 class="text-3xl md:text-4xl font-bold mt-4 tracking-tight text-white">Selected AI &amp; Backend Systems</h2>
           <div class="w-16 h-0.5 bg-gray-700 mx-auto mt-4"></div>
         </div>
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-gray-300 text-xl">
-              <i class="fas fa-mobile-alt"></i>
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Project 1: Chrysalis Finance -->
+          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-indigo-400 text-xl">
+                <i class="fas fa-chart-line"></i>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-1">Chrysalis Finance</h3>
+              <p class="text-gray-400 text-xs font-mono mb-3">Client Project · May 2026</p>
+              <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                Django financial-intelligence platform for Nigerian equities featuring real-time NGX market data, wallets, trading simulation, and a RAG-powered assistant that explains market movements.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2">Mobile Commerce App</h3>
-            <p class="text-gray-400 text-sm mb-3">Flutter + Django/FastAPI (In Progress)</p>
-            <p class="text-gray-300 text-sm">Cross-platform mobile app with JWT auth, Paystack integration, and API-driven order workflows. Efficient state management for responsive UI.</p>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-800">
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">Django</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">RAG</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">NGX Market Data</span>
+            </div>
           </div>
-          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-gray-300 text-xl">
-              <i class="fas fa-utensils"></i>
+
+          <!-- Project 2: Face Extraction & Identity Resolution -->
+          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-emerald-400 text-xl">
+                <i class="fas fa-user-check"></i>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-1">Face Extraction &amp; Identity Resolution</h3>
+              <p class="text-gray-400 text-xs font-mono mb-3">Client Project · Mar 2026 – Apr 2026</p>
+              <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                InsightFace computer vision pipeline that isolates specific individuals in group photos using 512-dimension face embeddings, ONNX Runtime, and pre-normalized cosine matching to cut CPU overhead in batch runs.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2">Menu-Card (SaaS API)</h3>
-            <p class="text-gray-400 text-sm mb-3">FastAPI + Pydantic | Aug 2025 – Oct 2025</p>
-            <p class="text-gray-300 text-sm">High-concurrency menu service with sub-100ms data retrieval using async endpoints and optimized PostgreSQL queries. Designed for mobile storefront consumption.</p>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-800">
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">InsightFace</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">ONNX Runtime</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">512-d Embeddings</span>
+            </div>
           </div>
-          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 transition-all">
-            <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-gray-300 text-xl">
-              <i class="fas fa-chart-line"></i>
+
+          <!-- Project 3: Open-Weight LLM & Retrieval Fine-Tuning -->
+          <div class="project-card bg-gray-900 border border-gray-800 rounded-2xl p-6 flex flex-col justify-between transition-all">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-gray-800 flex items-center justify-center mb-4 text-sky-400 text-xl">
+                <i class="fas fa-cubes"></i>
+              </div>
+              <h3 class="text-xl font-bold text-white mb-1">Open-Weight LLM &amp; Retrieval Tuning</h3>
+              <p class="text-gray-400 text-xs font-mono mb-3">AI Engineering · TechyZ RAG Corpus</p>
+              <p class="text-gray-300 text-sm leading-relaxed mb-5">
+                QLoRA fine-tuning of Gemma 4 (26B-A4B MoE, 31B dense) on RunPods with FP8 (vLLM) and GGUF (Ollama) quantization, plus contrastive tuning of Qwen3-Embedding and BGE reranker on mined hard-negatives.
+              </p>
             </div>
-            <h3 class="text-xl font-bold text-white mb-2">AI Content & Sentiment Tool</h3>
-            <p class="text-gray-400 text-sm mb-3">Gemini 2.5-Flash | July 2025</p>
-            <p class="text-gray-300 text-sm">Real-time NLP tool with multithreading to handle concurrent mobile requests without rate-limiting. Built for scalable AI insights.</p>
+            <div class="flex flex-wrap gap-1.5 pt-3 border-t border-gray-800">
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">QLoRA / Unsloth</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">vLLM FP8</span>
+              <span class="px-2.5 py-1 bg-gray-800 text-gray-300 rounded-md text-xs">BGE Reranker</span>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TECHNICAL SKILLS (Comprehensive) -->
+    <!-- TECHNICAL SKILLS -->
     <section id="skills" class="py-20 md:py-24">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="text-center mb-12">
@@ -275,86 +368,102 @@
         </div>
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-server text-gray-400"></i> Backend Engineering</h3>
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-project-diagram text-indigo-400"></i> AI, Agents &amp; Retrieval</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Python (Expert)</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">FastAPI</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Django ORM</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Flask</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">RESTful API</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">LangChain</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">LangGraph</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Enterprise RAG</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Text-to-SQL</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Qdrant</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Hybrid Search &amp; Reranking</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Gemini</span>
             </div>
           </div>
           <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-database text-gray-400"></i> Database & Caching</h3>
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-brain text-emerald-400"></i> Model Training &amp; Applied ML</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">QLoRA / LoRA (Unsloth)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">FP8 (vLLM)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">GGUF (Ollama)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Qwen3-Embedding &amp; BGE</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">InsightFace</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">ONNX Runtime</span>
+            </div>
+          </div>
+          <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-server text-sky-400"></i> Backend &amp; Async Systems</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Python</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Go</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">FastAPI</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Django / DRF</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Pydantic</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">SQLAlchemy</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">AsyncIO &amp; Celery</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Server-Sent Events</span>
+            </div>
+          </div>
+          <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-database text-gray-400"></i> Data &amp; Messaging</h3>
             <div class="flex flex-wrap gap-2">
               <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">PostgreSQL</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">SQLite</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">MySQL</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Oracle</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Microsoft SQL Server</span>
               <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Redis</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">SQLAlchemy</span>
             </div>
           </div>
           <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-mobile-alt text-gray-400"></i> Mobile/Web</h3>
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-shield-alt text-gray-400"></i> Security &amp; Identity</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Flutter</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Dart</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Provider/Riverpod</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">React</span>
-            </div>
-          </div>
-          <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-credit-card text-gray-400"></i> Fintech & Auth</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Paystack</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Flutterwave</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">OAuth2</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Keycloak (OIDC/OAuth2)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">RBAC</span>
               <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">JWT</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">KYC Workflows</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Row-Level Tenant Isolation</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Paystack &amp; KYC</span>
             </div>
           </div>
           <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-cloud-upload-alt text-gray-400"></i> DevOps & Tools</h3>
+            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-cloud text-gray-400"></i> Cloud &amp; Infrastructure</h3>
             <div class="flex flex-wrap gap-2">
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Docker</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">AWS (EC2, S3)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">AWS (ECS, RDS, S3)</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">RunPods GPU</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Docker &amp; Compose</span>
               <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">GitHub Actions</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Nginx</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Render</span>
-            </div>
-          </div>
-          <div class="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-            <h3 class="font-bold text-white mb-3 flex items-center gap-2"><i class="fas fa-brain text-gray-400"></i> AI/LLM & ML</h3>
-            <div class="flex flex-wrap gap-2">
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Pandas/NumPy</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Prompt Engineering</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Scikit-learn</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">ML Pipelines</span>
-              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Celery/Redis</span>
+              <span class="skill-tag px-3 py-1 bg-gray-800 border border-gray-700 rounded-full text-xs text-gray-300">Linux / Bash</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EDUCATION SECTION -->
+    <!-- EDUCATION & RECOGNITION SECTION -->
     <section class="py-16 bg-gray-900/30 border-y border-gray-800">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="grid md:grid-cols-2 gap-8">
+        <div class="grid md:grid-cols-3 gap-6">
           <div class="bg-gray-900/50 border border-gray-800 rounded-2xl p-6">
             <div class="flex items-center gap-3 mb-3">
-              <i class="fas fa-university text-2xl text-gray-400"></i>
-              <h3 class="text-xl font-bold text-white">Education</h3>
+              <i class="fas fa-university text-xl text-indigo-400"></i>
+              <h3 class="text-lg font-bold text-white">Education</h3>
             </div>
-            <p class="text-white font-medium">Bachelor of Science, Industrial Chemistry</p>
-            <p class="text-gray-400 text-sm">University of Ibadan, Ibadan, Nigeria · January 2021</p>
+            <p class="text-white font-medium">B.Sc., Industrial Chemistry</p>
+            <p class="text-gray-400 text-sm mt-1">University of Ibadan · 2021</p>
           </div>
           <div class="bg-gray-900/50 border border-gray-800 rounded-2xl p-6">
             <div class="flex items-center gap-3 mb-3">
-              <i class="fas fa-laptop-code text-2xl text-gray-400"></i>
-              <h3 class="text-xl font-bold text-white">Certification</h3>
+              <i class="fas fa-robot text-xl text-emerald-400"></i>
+              <h3 class="text-lg font-bold text-white">AI / ML Certification</h3>
             </div>
-            <p class="text-white font-medium">Python Backend Development</p>
-            <p class="text-gray-400 text-sm">SQI, College of ICT, Ibadan · Issued September 2023</p>
+            <p class="text-white font-medium">Data Science &amp; Machine Learning</p>
+            <p class="text-gray-400 text-sm mt-1">SQI College of ICT · 2023</p>
+          </div>
+          <div class="bg-gray-900/50 border border-gray-800 rounded-2xl p-6">
+            <div class="flex items-center gap-3 mb-3">
+              <i class="fas fa-sitemap text-xl text-sky-400"></i>
+              <h3 class="text-lg font-bold text-white">Architecture</h3>
+            </div>
+            <p class="text-white font-medium">System Architecture &amp; Design</p>
+            <p class="text-gray-400 text-sm mt-1">ScholarHat · 2026</p>
           </div>
         </div>
       </div>
@@ -365,27 +474,22 @@
       <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12 text-center">
         <div class="relative rounded-3xl bg-gray-900/50 border border-gray-800 p-8 md:p-12 shadow-2xl">
           <i class="fas fa-paper-plane text-4xl text-gray-500 mb-4"></i>
-          <h2 class="text-3xl md:text-4xl font-bold text-white">Ready to build something great?</h2>
+          <h2 class="text-3xl md:text-4xl font-bold text-white">Let's build production AI &amp; backend systems</h2>
           <p class="text-gray-400 text-lg max-w-2xl mx-auto mt-4">
-            Open to full-time roles, freelance contracts, and technical collaborations.
+            Open to AI Engineering, Backend Engineering, and ML infrastructure roles or technical collaborations.
           </p>
           <div class="mt-8 flex flex-wrap justify-center gap-4">
-            <a href="mailto:iarowosola@yahoo.com" class="inline-flex items-center gap-2 bg-white text-black font-semibold px-8 py-3 rounded-xl hover:bg-gray-200 transition-all">
-              <i class="fas fa-envelope"></i> iarowosola@yahoo.com
+            <a href="mailto:iarowosola25@gmail.com" class="inline-flex items-center gap-2 bg-white text-black font-semibold px-8 py-3 rounded-xl hover:bg-gray-200 transition-all">
+              <i class="fas fa-envelope"></i> iarowosola25@gmail.com
             </a>
             <a href="tel:+2349067442825" class="inline-flex items-center gap-2 bg-gray-800 border border-gray-700 text-white font-semibold px-8 py-3 rounded-xl hover:bg-gray-700 transition-all">
               <i class="fas fa-phone-alt"></i> +234-9067442825
             </a>
           </div>
           <div class="mt-8 flex justify-center gap-6 text-2xl">
-            <a href="https://github.com/Sevenwings26" target="_blank" class="text-gray-400 hover:text-white transition"><i class="fab fa-github"></i></a>
-            <a href="https://linkedin.com/in/iyanuarowosola" target="_blank" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
-            <a href="https://wa.me/2349067442825" 
-            class="text-gray-400 hover:text-green-500 transition" 
-            target="_blank">
-            <i class="fab fa-whatsapp"></i>
-            </a>
-
+            <a href="https://github.com/Sevenwings26" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="text-gray-400 hover:text-white transition"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/iyanuarowosola" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/2349067442825" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-gray-400 hover:text-green-500 transition"><i class="fab fa-whatsapp"></i></a>
           </div>
         </div>
       </div>
@@ -393,7 +497,7 @@
 
     <footer class="border-t border-gray-800 py-8 bg-black">
       <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-        <div class="flex items-center gap-2"><i class="fas fa-code text-gray-600"></i> Iyanu Arowosola — Full-Stack/ML Engineer & Systems Architect</div>
+        <div class="flex items-center gap-2"><i class="fas fa-microchip text-gray-600"></i> Iyanu Arowosola — AI, ML &amp; Backend Engineer</div>
         <div>© 2026 · Built with precision</div>
       </div>
     </footer>
